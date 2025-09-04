@@ -14,8 +14,13 @@
 
         default_layer {
             bindings = <
-                &kp X
-                &kp Z
+                &kp TAB       &kp Q       &kp W       &kp F       &kp P       &kp B       &kp J       &kp L       &kp U       &kp Y       &kp SEMI    &kp BSPC
+                &kp ESC       &kp A       &kp R       &kp S       &kp T       &kp G       &kp M       &kp N       &kp E       &kp I       &kp O       &kp SQT
+                &kp LSHFT     &kp Z       &kp X       &kp C       &kp D       &kp V       &kp K       &kp H       &kp X       &kp COMMA   &kp DOT     &kp SLASH
+                &kp LCTRL     &kp LGUI    &trans      &mo 1       &trans      &kp SPACE   &kp RET     &trans      &mo 2        &trans      &kp LALT    &kp DEL
+
+
+
             >;
         };
     };
